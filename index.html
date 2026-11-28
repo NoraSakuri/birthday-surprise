@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Birthday Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-heart">💙</div>
+
+            <h1>Something Special For My King...</h1>
+            <p>Preparing a little magic just for you 👑✨</p>
+
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+
+            <span class="loading-text">Loading...</span>
+        </div>
+    </div>
+
+
+    <div class="birthday-container">
+
+
+        <div class="welcome">
+            <h1>Hey My Handsome Boy 💙</h1>
+
+            <p>
+                I made this special surprise just for you.
+            </p>
+        </div>
+
+        <button id="surpriseBtn">
+            Open Your Surprise 🎁
+        </button>
+
+    </div>
+
+
+    <!-- Custom Music Player -->
+    <div class="music-player" id="musicPlayer">
+
+        <button class="music-cover" id="musicCover" aria-label="Toggle music player">
+            🎵
+        </button>
+
+        <div class="music-details">
+            <h4 id="songTitle">Birthday Song</h4>
+            <p id="songArtist">Made With Love 💗</p>
+        </div>
+
+        <button id="musicPlayBtn" aria-label="Play music">
+            ▶
+        </button>
+
+        <button id="expandMusicBtn" aria-label="Expand music player">
+            ⌃
+        </button>
+
+        <div class="music-expanded" id="musicExpanded">
+
+            <!-- Song Selection -->
+            <div class="song-selector">
+                <label for="songSelect">Choose Your Song 💗</label>
+
+                <select id="songSelect">
+                    <option value="0">🎂 Birthday Song</option>
+                    <option value="1">💙 Romantic Melody</option>
+                    <option value="2">✨ Our Memories</option>
+                </select>
+            </div>
+
+
+            <div class="music-progress">
+                <span id="currentTime">0:00</span>
+
+                <input type="range" id="musicProgress" min="0" max="100" value="0" aria-label="Song progress">
+
+                <span id="totalTime">0:00</span>
+            </div>
+
+            <div class="music-controls">
+                <button id="prevSongBtn" aria-label="Previous song">
+                    ⏮
+                </button>
+
+                <button id="mainPlayBtn" aria-label="Play music">
+                    ▶
+                </button>
+
+                <button id="nextSongBtn" aria-label="Next song">
+                    ⏭
+                </button>
+
+                <button id="repeatBtn" aria-label="Toggle repeat">
+                    🔁
+                </button>
+
+                <button id="shuffleBtn" aria-label="Toggle shuffle">
+                    🔀
+                </button>
+            </div>
+
+
+            <div class="volume-control">
+                <button id="muteBtn" aria-label="Mute music">
+                    🔊
+                </button>
+
+                <input type="range" id="musicVolume" min="0" max="1" step="0.01" value="0.5" aria-label="Music volume">
+
+                <span id="volumeValue">50%</span>
+            </div>
+
+        </div>
+    </div>
+
+    <audio id="birthdayAudio" preload="metadata"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
