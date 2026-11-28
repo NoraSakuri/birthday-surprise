@@ -2877,3 +2877,22 @@ body {
         animation: none;
     }
 }
+
+/* Mobile Button Size Fix */
+@media (max-width: 480px) {
+
+    #surpriseBtn,
+    .action-btn {
+        width: auto;
+        max-width: min(260px, 90%);
+        padding: 12px 20px;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .action-btn {
+        margin-top: 18px;
+    }
+}
